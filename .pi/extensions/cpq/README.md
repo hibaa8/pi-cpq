@@ -67,9 +67,3 @@ I prefer NVIDIA and no RGB. Something quiet would be great.
 - No email, no external API calls, no real prices
 - Parts are sourced exclusively from the fake inventory in `inventory.ts`
 
-## Extending
-
-- Add real parts to `inventory.ts`
-- Update allocation fractions in `bom-builder.ts` for different use cases
-- Add new evaluation rules in `rules.ts`
-- Add new tools in `index.ts` following the same `pi.registerTool(...)` pattern
