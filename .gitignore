@@ -28,6 +28,7 @@ coverage/
 .pi_config/
 tui-debug.log
 compaction-results/
+cpq-quotes/
 .opencode/
 syntax.jsonl
 out.jsonl
